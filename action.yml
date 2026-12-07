@@ -13,7 +13,7 @@ inputs:
         required: true
 runs:
     using: 'docker'
-    image: 'docker://owasp/dependency-check-action:latest@sha256:fa1634e8b3114757684835ee27cc6db161dde7b2d6d3047079ff943dabe57ce2'
+    image: 'docker://owasp/dependency-check-action:latest@sha256:df56abe30e697eb028a9f3c271208e68b55aac6af30e6514d2f4fde053509919'
     args:
 
         - '--project'
